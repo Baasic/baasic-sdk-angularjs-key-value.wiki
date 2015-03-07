@@ -46,7 +46,7 @@ Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/r
 
 **Example**:
 ```js
-uriTemplateService.parse("route/{?embed,fields,options}").expand({embed: "embeddedResource"});
+baasicKeyValueRouteService.parse("route/{?embed,fields,options}").expand({embed: "embeddedResource"});
 ```
 
 
