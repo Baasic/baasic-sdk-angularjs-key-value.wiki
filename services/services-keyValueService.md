@@ -1,6 +1,6 @@
 # baasicKeyValueService
 
-
+Baasic Key-Value Service provides an easy way to consume Baasic Key-Value REST API.
 
 
 
@@ -111,7 +111,4 @@ baasicKeyValueService.remove(existingResource)
 **Author:** Mono-Software
 
 **License:** MIT 
-
-**Overview:** Key value service.
-
 

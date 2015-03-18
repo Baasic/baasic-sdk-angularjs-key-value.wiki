@@ -1,7 +1,7 @@
 **Baasic Key Value Set Navigation**
 
+ * [Home](home)
  * [baasicKeyValue.moduleDefinition](baasicKeyValue.moduleDefinition)
- * [home.markdown](home.markdown)
 
 * services
 

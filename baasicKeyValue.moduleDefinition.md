@@ -1,6 +1,6 @@
 # baasic.keyValue
 
-An angular module is a container for the different parts of your app - services, directives etc. In order to use baasic.keyValue module functionality it must be added as a dependency to your app.
+The angular.module is a global place for creating, registering or retrieving modules. All modules should be registered in an application using this mechanism. An angular module is a container for the different parts of your app - services, directives etc. In order to use `baasic.keyValue` module functionality it must be added as a dependency to your app.
 
 
 
@@ -26,14 +26,10 @@ An angular module is a container for the different parts of your app - services,
 * * *
 
 
-* * *
 
 *(c) 2015 Mono-Software*
 
 **Author:** Mono-Software
 
 **License:** MIT 
-
-**Overview:** The angular.module is a global place for creating, registering or retrieving modules. All modules should be registered in an application using this mechanism.
-
 

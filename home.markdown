@@ -1,1 +1,0 @@
-#### [Api documentation](_sidebar)
