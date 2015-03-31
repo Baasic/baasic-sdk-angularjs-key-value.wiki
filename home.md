@@ -11,7 +11,7 @@ Baasic AngularJS Key-Value services and their functions can be found bellow. For
 * [Baasic Security SDK Documentation](../../../baasic-sdk-angularjs-security/wiki)
 * [Baasic Value Set SDK Documentation](../../../baasic-sdk-angularjs-value-set/wiki)
 
-#### baasicKeyValueService
+### baasicKeyValueService
 
 Baasic Key-Value Service provides an easy way to consume Baasic Key-Value REST API.
 
@@ -44,7 +44,7 @@ var uri = params["model"].links('delete').href;
 
 For more information please visit the [keyValueService](services-keyValueService) documentation.
 
-#### baasicKeyValueRouteService
+### baasicKeyValueRouteService
 
 Baasic Key-Value Route Service provides Baasic route templates which can be expanded to Baasic REST URI's through the [URI Template](../../../uritemplate-js) by providing it with an object that contains URI parameters. `baasicKeyValueService` uses `baasicKeyValueRouteService` to obtain a part of needed routes while the other part is obtained through HAL. `baasicKeyValueRouteService` by convention uses the same function names as `baasicKeyValueService`.
 

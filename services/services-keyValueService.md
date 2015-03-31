@@ -13,7 +13,7 @@ Provides direct access to `baasicKeyValueRouteService`.
 
 **Example**:
 ```js
-baasicKeyValueRouteService.routeService.get.expand(expandObject);
+baasicKeyValueService.routeService.get.expand(expandObject);
 ```
 
 
