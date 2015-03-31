@@ -1,4 +1,8 @@
-## SDK Documentation
+## Key-Value Module
+
+Baasic AngularJS Key-Value services and their functions can be found bellow. For further details please check the [API documentation](../../../baasic-rest-api/wiki)
+
+### SDK Documentation
 * [Baasic App. Settings SDK Documentation](../../../baasic-sdk-angularjs-app-settings/wiki)
 * [Baasic Articles SDK Documentation](../../../baasic-sdk-angularjs-articles/wiki)
 * [Baasic Core SDK Documentation](../../../baasic-sdk-angularjs-core/wiki)
@@ -7,12 +11,7 @@
 * [Baasic Security SDK Documentation](../../../baasic-sdk-angularjs-security/wiki)
 * [Baasic Value Set SDK Documentation](../../../baasic-sdk-angularjs-value-set/wiki)
 
-
-## Key-Value Module
-
-Baasic AngularJS Key-Value services and their functions can be found bellow. For further details please check the [API documentation](../../../baasic-rest-api/wiki)
-
-##### baasicKeyValueService
+#### baasicKeyValueService
 
 Baasic Key-Value Service provides an easy way to consume Baasic Key-Value REST API.
 
@@ -50,7 +49,7 @@ var uri = params["model"].links('delete').href;
 // the uri would yield "/key-values/myKey"
 ```
 
-##### baasicKeyValueRouteService
+#### baasicKeyValueRouteService
 
 Baasic Key-Value Route Service provides Baasic route templates which can be expanded to Baasic REST URI's through the [URI Template](../../../uritemplate-js) by providing it with an object that contains URI parameters. `baasicKeyValueService` uses `baasicKeyValueRouteService` to obtain a part of needed routes while the other part is obtained through HAL. `baasicKeyValueRouteService` by convention uses the same function names as `baasicKeyValueService`.
 
@@ -64,5 +63,5 @@ URI templates can be expanded manually like this:
 ```javascript
 var params = { searchQuery: "myQuery", page: 1, rpp: 10 };
 var uri = baasicKeyValueRouteService.find.expand(params);
-// uri will yield "/key-values/?searchQuery=myQuery&page=1&rpp=10"
+// uri will yield "/key-values/?searchQuery=<search-phrase>&page=1&rpp=10"
 ```

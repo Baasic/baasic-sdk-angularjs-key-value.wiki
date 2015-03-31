@@ -18,7 +18,7 @@ baasicKeyValueService.find({
   pageSize : 10,
   orderBy : "key",
   orderDirection : "desc",
-  search : "searchTerm"
+  search : "<search-phrase>"
 })
 .success(function (collection) {
   // perform success action here
@@ -36,7 +36,7 @@ Returns a promise that is resolved once the get action has been performed. Succe
 
 **Example**:
 ```js
-baasicKeyValueService.get("uniqueID")
+baasicKeyValueService.get("<key-value-id>")
 .success(function (data) {
   // perform success action here
 })
@@ -54,8 +54,8 @@ Returns a promise that is resolved once the create key value action has been per
 **Example**:
 ```js
 baasicKeyValueService.create({
-  key : "key",
-  value : "value", 
+  key : "<key>",
+  value : "<value>", 
 })
 .success(function (data) {
   // perform success action here
@@ -74,7 +74,7 @@ Returns a promise that is resolved once the update key value action has been per
 **Example**:
 ```js
 // Existing resource is a resource previously fetched using get action.
-existingResource.value = "updated value";
+existingResource.value = "<new-value>";
 baasicKeyValueService.update(existingResource)
 .success(function (data) {
   // perform success action here
