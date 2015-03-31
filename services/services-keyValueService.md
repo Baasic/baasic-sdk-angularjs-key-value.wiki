@@ -6,9 +6,20 @@ Baasic Key-Value Service provides an easy way to consume Baasic Key-Value REST A
 
 * * *
 
+### baasicKeyValueService.routeService() 
+
+Provides direct access to `baasicKeyValueRouteService`.
+
+
+**Example**:
+```js
+baasicKeyValueRouteService.routeService.get.expand(expandObject);
+```
+
+
 ### baasicKeyValueService.find() 
 
-Returns a promise that is resolved once the find action has been performed. Success response returns a list of key value resources.
+Returns a promise that is resolved once the find action has been performed. Success response returns a list of key value resources matching the given criteria.
 
 
 **Example**:
@@ -16,8 +27,8 @@ Returns a promise that is resolved once the find action has been performed. Succ
 baasicKeyValueService.find({
   pageNumber : 1,
   pageSize : 10,
-  orderBy : "key",
-  orderDirection : "desc",
+  orderBy : "<key>",
+  orderDirection : "<desc>",
   search : "<search-phrase>"
 })
 .success(function (collection) {
@@ -31,7 +42,7 @@ baasicKeyValueService.find({
 
 ### baasicKeyValueService.get() 
 
-Returns a promise that is resolved once the get action has been performed. Success response returns the key value resource.
+Returns a promise that is resolved once the get action has been performed. Success response returns the specified key value resource.
 
 
 **Example**:
@@ -48,7 +59,7 @@ baasicKeyValueService.get("<key-value-id>")
 
 ### baasicKeyValueService.create() 
 
-Returns a promise that is resolved once the create key value action has been performed.
+Returns a promise that is resolved once the create key value action has been performed, this action creates a new key value resource.
 
 
 **Example**:
@@ -68,7 +79,11 @@ baasicKeyValueService.create({
 
 ### baasicKeyValueService.update() 
 
-Returns a promise that is resolved once the update key value action has been performed.
+Returns a promise that is resolved once the update key value action has been performed, this action updates a key value resource. This function doesn't use `baasicKeyValueRouteService` for obtaining route templates, however `update` route can be obtained from key value resource (HAL enabled) objects like this:
+```
+var params = baasicApiService.removeParams(keyValueObject);
+var uri = params["model"].links('put').href;
+```
 
 
 **Example**:
@@ -87,7 +102,11 @@ baasicKeyValueService.update(existingResource)
 
 ### baasicKeyValueService.remove() 
 
-Returns a promise that is resolved once the remove action has been performed. If the action is successfully completed the key value resource is permanently removed from the system.
+Returns a promise that is resolved once the remove action has been performed. This action removes a key value resource from the system if successfully compleded. This function doesn't use `baasicKeyValueRouteService` for obtaining route templates, however `remove` route can be obtained from key value resource (HAL enabled) objects like this:
+```
+var params = baasicApiService.removeParams(keyValueObject);
+var uri = params["model"].links('delete').href;
+```
 
 
 **Example**:
@@ -106,9 +125,9 @@ baasicKeyValueService.remove(existingResource)
 
 * * *
 
-*(c) 2015 Mono-Software*
+*(c) 2015 Mono*
 
-**Author:** Mono-Software
+**Author:** Mono
 
 **License:** MIT 
 
