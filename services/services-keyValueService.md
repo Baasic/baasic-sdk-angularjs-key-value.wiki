@@ -1,6 +1,6 @@
 # baasicKeyValueService
 
-Baasic Key-Value Service provides an easy way to consume Baasic Key-Value REST API.
+Baasic Key Value Service provides an easy way to consume Baasic Key Value REST API.
 
 
 
