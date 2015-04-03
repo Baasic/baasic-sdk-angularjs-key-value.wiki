@@ -13,7 +13,7 @@ Parses find key value route which can be expanded with additional options. Suppo
 
 **Example**:
 ```js
-baasicKeyValueRouteService.find.expand({searchQuery: "<search-phrase>"});               
+baasicKeyValueRouteService.find.expand({searchQuery: '<search-phrase>'});               
 ```
 
 
@@ -24,7 +24,7 @@ Parses get key value route which must be expanded with the Id of the previously 
 
 **Example**:
 ```js
-baasicKeyValueRouteService.get.expand({id: "<key-value-id>"});               
+baasicKeyValueRouteService.get.expand({id: '<key-value-id>'});               
 ```
 
 
@@ -46,12 +46,14 @@ Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/r
 
 **Example**:
 ```js
-baasicKeyValueRouteService.parse("route/{?embed,fields,options}").expand({embed: "<embedded-resource>"});
+baasicKeyValueRouteService.parse('route/{?embed,fields,options}').expand({embed: '<embedded-resource>'});
 ```
 
 
 
 * * *
+
+
 
 *(c) 2015 Mono*
 
