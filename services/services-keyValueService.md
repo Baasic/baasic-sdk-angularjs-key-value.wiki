@@ -1,6 +1,6 @@
 # baasicKeyValueService
 
-Baasic Key Value Service provides an easy way to consume Baasic Key Value REST API.
+Baasic Key Value Service provides an easy way to consume Baasic Key Value REST API. In order to obtain a needed routes `baasicKeyValueService` uses `baasicKeyValueRouteService`.
 
 
 
@@ -79,7 +79,7 @@ baasicKeyValueService.create({
 
 ### baasicKeyValueService.update() 
 
-Returns a promise that is resolved once the update key value action has been performed, this action updates a key value resource. This function doesn't use `baasicKeyValueRouteService` for obtaining route templates, however `update` route can be obtained from key value resource (HAL enabled) objects like this:
+Returns a promise that is resolved once the update key value action has been performed, this action updates a key value resource. This route uses HAL enabled objects to obtain routes and therefore it doesn't use `baasicKeyValueRouteService` route template, here is an example of how a route can be obtained from HAL enabled objects:
 ```
 var params = baasicApiService.removeParams(keyValue);
 var uri = params['model'].links('put').href;
@@ -102,7 +102,7 @@ baasicKeyValueService.update(keyValue)
 
 ### baasicKeyValueService.remove() 
 
-Returns a promise that is resolved once the remove action has been performed. This action removes a key value resource from the system if successfully compleded. This function doesn't use `baasicKeyValueRouteService` for obtaining route templates, however `remove` route can be obtained from key value resource (HAL enabled) objects like this:
+Returns a promise that is resolved once the remove action has been performed. This action removes a key value resource from the system if successfully compleded. This route uses HAL enabled objects to obtain routes and therefore it doesn't use `baasicKeyValueRouteService` route template, here is an example of how a route can be obtained from HAL enabled objects:
 ```
 var params = baasicApiService.removeParams(keyValue);
 var uri = params['model'].links('delete').href;
@@ -125,7 +125,9 @@ baasicKeyValueService.remove(keyValue)
 
 * * *
 
-
+**Notes:**
+ - Refer to the [REST API documentation](https:&#x2F;&#x2F;github.com&#x2F;Baasic&#x2F;baasic-rest-api&#x2F;wiki) for detailed information about Baasic REST API end-points.
+ - All end-point objects are transformed by the associated route service.
 
 *(c) 2015 Mono*
 
