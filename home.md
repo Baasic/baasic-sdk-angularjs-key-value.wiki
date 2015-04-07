@@ -1,6 +1,6 @@
-## Key-Value Module
+## Key Value Module
 
-Baasic AngularJS Key-Value services and their functions can be found bellow. For further details please check the [API documentation](../../../baasic-rest-api/wiki)
+Baasic AngularJS Key Value services and their functions can be found bellow. For further details please check the [API documentation](../../../baasic-rest-api/wiki)
 
 ### SDK Documentation
 * [Baasic App. Settings SDK Documentation](../../../baasic-sdk-angularjs-app-settings/wiki)
@@ -13,6 +13,6 @@ Baasic AngularJS Key-Value services and their functions can be found bellow. For
 
 ### baasicKeyValueService
 
-Baasic Key-Value Service provides an easy way to consume Baasic Key-Value REST API.
+Baasic Key Value Service provides an easy way to consume Baasic Key Value REST API.
 
 For more information please visit the [keyValueService](services-keyValueService) documentation.
