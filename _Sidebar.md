@@ -1,6 +1,7 @@
 **Baasic Key Value Set Navigation**
 
  * [Home](home)
+ * [_Footer](_Footer)
  * [baasicKeyValue.moduleDefinition](baasicKeyValue.moduleDefinition)
 
 * services
