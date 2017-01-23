@@ -29,9 +29,9 @@ The angular.module is a global place for creating, registering or retrieving mod
 
 
 
+*(c) 2017 Mono Ltd*
 
+**Author:** Mono Ltd
 
-
-
-
+**License:** MIT 
 
